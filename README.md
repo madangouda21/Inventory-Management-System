@@ -22,7 +22,7 @@ Version Control: Git, GitHub
 
 Installation and Setup
 Clone the Repository:
-git clone https://github.com/mangasuliharsh/InventoryManagement.git
+git clone : 
 Navigate to the Project Directory:
 cd InventoryManagement
 
