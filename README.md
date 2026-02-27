@@ -56,6 +56,6 @@ This project is licensed under the MIT License.
 
 Contact
 For any queries or suggestions, feel free to reach out:
-Email: harshmanagasuli535@gmail.com
+Email: madangouda21@gmail.com
 
-GitHub: managsuliharsh
+GitHub: madangouda21
